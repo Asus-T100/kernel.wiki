@@ -4,7 +4,7 @@ sound, screen brightness, multitouch touchpad, bluetooth, wifi, rotation/brightn
 # !!!!!!!!!!!!!! WARNING !!!!!!!!!!!!!!!!!
 # ONLY PROCEED OF YOU OWN A T100TAF and HAVE ADVANCED LINUX KNOWLEDGE
 !!!!!!!!!!!!!! WARNING !!!!!!!!!!!!!!!!!
-I don't guarantee that you will not fry your speakers or your device if you proceed...
+## I don't guarantee that you will not fry your speakers or your device if you proceed...
 Everything works perfectly on mine....
 !!!!!!!!!!!!!! WARNING !!!!!!!!!!!!!!!!!
 
@@ -59,15 +59,14 @@ CONFIG_ACPI_CUSTOM_DSDT=y
 
 
 
-or patch it yourself:
-1.) Extract ACPI tables (as root): # cat /sys/firmware/acpi/tables/DSDT > dsdt.dat
+or patch it you > dsdt.dat
 2.) Decompile: iasl -d dsdt.dat
 
 3.) open and find dsdt.dsl
 
             Method (_STA, 0, NotSerialized)  // _STA: Status
             {
-                If (((P10A == Zero) || (L11D == One)))
+    ``            If (((P10A == Zero) || (L11D == One)))
                 {
                     Return (Zero)
                 }
