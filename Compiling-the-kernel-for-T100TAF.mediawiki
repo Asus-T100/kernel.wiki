@@ -1,10 +1,10 @@
 I WAS ABLE TO GET WORKING EVERYTHING EXCEPT THE CAMERA:
 sound, screen brightness, multitouch touchpad, bluetooth, wifi, rotation/brightness sensors
 
-# !!!!!!!!!!!!!! WARNING !!!!!!!!!!!!!!!!!
-# ONLY PROCEED OF YOU OWN A T100TAF and HAVE ADVANCED LINUX KNOWLEDGE
 !!!!!!!!!!!!!! WARNING !!!!!!!!!!!!!!!!!
-## I don't guarantee that you will not fry your speakers or your device if you proceed...
+ONLY PROCEED OF YOU OWN A T100TAF and HAVE ADVANCED LINUX KNOWLEDGE
+!!!!!!!!!!!!!! WARNING !!!!!!!!!!!!!!!!!
+I don't guarantee that you will not fry your speakers or your device if you proceed...
 Everything works perfectly on mine....
 !!!!!!!!!!!!!! WARNING !!!!!!!!!!!!!!!!!
 
@@ -66,7 +66,7 @@ or patch it you > dsdt.dat
 
             Method (_STA, 0, NotSerialized)  // _STA: Status
             {
-    ``            If (((P10A == Zero) || (L11D == One)))
+                If (((P10A == Zero) || (L11D == One)))
                 {
                     Return (Zero)
                 }
