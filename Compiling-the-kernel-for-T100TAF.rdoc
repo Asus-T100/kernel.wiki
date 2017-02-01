@@ -63,7 +63,7 @@ or patch it you > dsdt.dat
 2.) Decompile: iasl -d dsdt.dat
 
 3.) open and find dsdt.dsl
-
+(({
             Method (_STA, 0, NotSerialized)  // _STA: Status
             {
                 If (((P10A == Zero) || (L11D == One)))
@@ -79,7 +79,7 @@ or patch it you > dsdt.dat
 
                 Return (0x0F)
             }
-
+}))
 4.) Recompile: iasl -tc dsdt.dsl
 
 5.) Use the generated *.hex in your kernel
