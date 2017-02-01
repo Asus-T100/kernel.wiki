@@ -153,6 +153,12 @@ WIFI:
 https://github.com/Asus-T100/firmware/blob/master/brcm/brcmfmac43340-sdio.txt
 * put it in */lib/firmware/brcm/*
 
-
+PREPATCHED KERNEL:
+~~~~~~~~~~~~~~~~~~
+* You can use my prepatched kernel source
+-----------------
+https://github.com/Asus-T100/kernel/tree/linux-4.9.x
+-----------------
+* Be sure to use the linux-4.9.x branch (currently its stable)
 
 
